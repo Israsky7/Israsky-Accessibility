@@ -1,0 +1,78 @@
+.iact-skip-link {
+    position: absolute;
+    left: -999px;
+    top: 10px;
+    padding: 12px 16px;
+    background: #000;
+    color: #fff;
+    z-index: 99999;
+    text-decoration: none;
+}
+
+.iact-skip-link:focus {
+    left: 10px;
+}
+
+.iact-toolbar {
+    position: fixed;
+    bottom: 16px;
+    right: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px;
+    background: #ffffff;
+    border: 2px solid #000;
+    border-radius: 8px;
+    z-index: 99998;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.iact-btn {
+    font-size: 14px;
+    border: 1px solid #000;
+    background: #f7f7f7;
+    color: #000;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.iact-btn:focus,
+.iact-btn:hover {
+    outline: 3px solid #ffcc00;
+    outline-offset: 2px;
+}
+
+body.iact-contrast {
+    background: #000 !important;
+    color: #fff !important;
+}
+
+body.iact-contrast a,
+body.iact-contrast button,
+body.iact-contrast input,
+body.iact-contrast textarea {
+    color: #fff !important;
+    background: #000 !important;
+    border-color: #fff !important;
+}
+
+body.iact-underline a {
+    text-decoration: underline !important;
+}
+
+body.iact-underline a:hover,
+body.iact-underline a:focus {
+    text-decoration-thickness: 3px;
+}
+
+@media (max-width: 600px) {
+    .iact-toolbar {
+        right: 10px;
+        left: 10px;
+        bottom: 10px;
+        justify-content: center;
+    }
+}
